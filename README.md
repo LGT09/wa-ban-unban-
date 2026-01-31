@@ -32,7 +32,7 @@ this tool allow an attacker to conduct DOS attack against whatsapp user, whatsap
 apt install python3
 ```
 ```
-git clone https://github.com/evilfeonix/wa-ban-unban.git
+git clone https://github.com/LGT09/wa-ban-unban.git
 ```
 ```
 cd wa-ban-unban 
